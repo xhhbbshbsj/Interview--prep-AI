@@ -5,8 +5,11 @@ import numpy as np
 import base64
 from deepface import DeepFace
 from textblob import TextBlob
+import logging
 
 app = Flask(__name__)
+log = logging.getLogger('werkzeug')
+log.setLevel(logging.ERROR)
 CORS(app)
 
 def decode_image(base64_string):
@@ -76,4 +79,4 @@ def analyze_text():
         return jsonify({'sentiment': 50})
 
 if __name__ == '__main__':
-    app.run(port=5001, debug=True)
+    app.run(port=5001, debug=True, threaded=True)
