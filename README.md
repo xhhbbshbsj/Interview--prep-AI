@@ -1,6 +1,6 @@
 # 🎯 PrepAI - AI-Powered Mock Interview Assistant
 
-PrepAI is an advanced, full-stack, microservice-based web application designed to help job seekers ace their interviews through real-time feedback. By leveraging **Computer Vision (CV)**, **Natural Language Processing (NLP)**, and **Generative AI**, PrepAI analyzes facial expressions, speech sentiment, and answer quality to provide a comprehensive, personalized performance report.
+PrepAI is an advanced, full-stack, microservice-based web application designed to help job seekers ace their interviews through real-time feedback. By leveraging **Computer Vision (CV)**, **Natural Language Processing (NLP)**, and **Generative AI**, PrepAI analyzes facial expressions, speech sentiment, and answer quality to provide a comprehensive, personalized performance report in web page.
 
 ---
 
